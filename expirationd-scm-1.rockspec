@@ -11,8 +11,7 @@ description = {
     maintainer = "Oleg Jukovec <oleg.jukovec@tarantool.org>"
 }
 dependencies = {
-    "lua >= 5.1", -- actually tarantool > 1.6
-    "checks >= 2.1",
+    "lua >= 5.1", -- actually tarantool >= 2.11
 }
 build = {
     type = "builtin",

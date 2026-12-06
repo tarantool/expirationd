@@ -678,7 +678,6 @@ function g.test_apply_config_start_cfg_task(cg)
 end
 
 function g.test_apply_config_start_cfg_task_with_box_func(cg)
-    t.skip_if(_TARANTOOL < '2', 'Restricted support in Tarantool 1.10')
     local task_name = 'cfg'
     cg.role.apply_config({
         expirationd = {
@@ -694,7 +693,6 @@ function g.test_apply_config_start_cfg_task_with_box_func(cg)
 end
 
 function g.test_apply_config_start_cfg_task_with_correct_order(cg)
-    t.skip_if(_TARANTOOL < '2', 'Restricted support in Tarantool 1.10')
     t.assert_not(rawget(_G, always_true_func_name_with_side_effect_flag))
     local task_name = 'cfg'
     cg.space:insert({1, "1"})

@@ -1,5 +1,8 @@
 local expirationd = require('expirationd')
-local checks = require('checks')
+local is_checks_package, checks = pcall(require, 'checks')
+if not is_checks_package then
+    checks = function() end
+end
 
 local started = {}
 

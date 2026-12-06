@@ -6,13 +6,19 @@
 -- local support functions
 -- ========================================================================= --
 
-local checks = require("checks")
+local is_checks_package, checks = pcall(require, "checks")
 local fun = require("fun")
 local log = require("log")
 local fiber = require("fiber")
 local is_metrics_package, metrics = pcall(require, "metrics")
 local is_hotreload_package, hotreload = pcall(require, "cartridge.hotreload")
 local strategy_lifetime_all = require("expirationd.strategy.lifetime_all")
+
+if not is_checks_package then
+    log.warn("expirationd: checks module is not installed, " ..
+             "argument validation is disabled")
+    checks = function() end
+end
 
 -- get fiber id function
 local function get_fiber_id(fiber)

@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Changed
 
+- Removed the `checks` dependency. It is bundled with Tarantool since 2.11.0.
+  On older versions expirationd still works, but if `checks` is not installed
+  a warning is logged.
+
 ### Fixed
 
 ## 1.7.0 - 2025-09-17

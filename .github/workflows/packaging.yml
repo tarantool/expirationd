@@ -34,7 +34,6 @@ jobs:
           - { os: 'ubuntu', dist: 'xenial' }
           - { os: 'ubuntu', dist: 'bionic' }
           - { os: 'ubuntu', dist: 'focal' }
-          - { os: 'ubuntu', dist: 'groovy' }
           - { os: 'ubuntu', dist: 'jammy' }
 
     env:

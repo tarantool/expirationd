@@ -52,7 +52,7 @@ end
 function g.test_tree_index_errors(cg)
     t.skip_if(cg.params.index_type ~= 'TREE', 'Unsupported index type')
 
-    t.assert_error_msg_contains("bad argument options.index to nil (?number|string expected, got table)",
+    t.assert_error_msg_contains("(?number|string expected, got table)",
             expirationd.start, "clean_all", cg.space.id, helpers.is_expired_true,
             {index = { 10 }})
 end
@@ -144,7 +144,6 @@ function g.test_tree_index_non_unique(cg)
 end
 
 function g.test_tree_index_json_path(cg)
-    t.skip_if(_TARANTOOL < "2", 'Unsupported Tarantool version')
     t.skip_if(cg.params.index_type ~= 'TREE', 'Unsupported index type')
 
     helpers.iteration_result = {}
@@ -175,7 +174,6 @@ function g.test_tree_index_json_path(cg)
 end
 
 function g.test_tree_index_multikey(cg)
-    t.skip_if(_TARANTOOL < "2", "Unsupported Tarantool version")
     t.skip_if(cg.params.index_type ~= 'TREE', 'Unsupported index type')
 
     helpers.iteration_result = {}

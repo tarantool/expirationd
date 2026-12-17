@@ -64,7 +64,7 @@ jobs:
       # [1]: https://github.com/luarocks/luarocks/wiki/Types-of-rocks
       - uses: tarantool/setup-tarantool@v4
         with:
-          tarantool-version: '1.10'
+          tarantool-version: '2.11'
       - run: tt rocks install expirationd-${{ env.TAG }}-1.rockspec
       - run: tt rocks pack expirationd ${{ env.TAG }}
 

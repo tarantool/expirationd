@@ -37,7 +37,7 @@ function g.test_passing(cg)
     task:kill()
 
     -- errors
-    t.assert_error_msg_contains("bad argument options.process_while to nil (?string|function expected, got number)",
+    t.assert_error_msg_contains("(?string|function expected, got number)",
             expirationd.start, "clean_all", cg.space.id, helpers.is_expired_true,
             { process_while = 123 })
 end

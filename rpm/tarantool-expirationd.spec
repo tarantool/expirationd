@@ -7,10 +7,9 @@ License: BSD
 URL: https://github.com/tarantool/tarantool-expirationd
 Source0: https://github.com/tarantool/%{name}/archive/%{version}/%{name}-%{version}.tar.gz
 BuildArch: noarch
-BuildRequires: tarantool >= 1.7.4.0
+BuildRequires: tarantool >= 2.11.0
 BuildRequires: /usr/bin/prove
-Requires: tarantool >= 1.7.4.0
-Requires: tarantool-checks >= 2.1
+Requires: tarantool >= 2.11.0
 %description
 This package can turn Tarantool into a persistent memcache replacement,
 but is powerful enough so that your own expiration strategy can be defined.

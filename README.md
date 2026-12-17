@@ -33,7 +33,7 @@ Table below may help you to choose a proper module for your requirements:
 
 ## Prerequisites
 
-* Tarantool 1.10+ (`tarantool` package, see [documentation](https://www.tarantool.io/en/download/)).
+* Tarantool 2.11+ (`tarantool` package, see [documentation](https://www.tarantool.io/en/download/)).
 
 ## Installation
 

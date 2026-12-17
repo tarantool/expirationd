@@ -115,7 +115,6 @@ end
 -- init/stop/validate_config/apply_config well tested in test/unit/role_test.lua
 -- here we just ensure that it works as expected
 function g.test_start_task_from_config_with_functions_from_box_func(cg)
-    t.skip_if(_TARANTOOL < '2', 'Restricted support in Tarantool 1.10')
     t.assert_equals(3, cg.cluster:server('s1-master').net_box:eval([[
         box.schema.func.create('forever_true_test', {
             body = "function(...) return true end",

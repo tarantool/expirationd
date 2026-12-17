@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Changed
 
+### Removed
+
+- Dropped support for Tarantool versions older than 2.11 and removed the
+  `checks` dependency, which is bundled with Tarantool since 2.11.0.
+
 ### Fixed
 
 ## 1.7.0 - 2025-09-17
